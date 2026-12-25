@@ -12,9 +12,9 @@ author: Matthew Rocklin
 [Claude Chic](/claudechic) is an alternative Claude Code UI that provides the following:
 
 -  [**Style:**](#1-style) visually organizes the message stream for legibility
--  [**Git Worktrees:**](#git-worktrees) organizes concurrent worktrees
--  [**Multiple Agents:**](#multiple-agents) runs many sessions from the same window
--  [**Quality of Life:**](#quality-of-life) loads of other features like diff viewer, shell commands, and more
+-  [**Git Worktrees:**](#2-git-worktrees) organizes concurrent worktrees
+-  [**Multiple Agents:**](#3-multiple-agents) runs many sessions from the same window
+-  [**Quality of Life:**](#4-quality-of-life) loads of other features like diff viewer, shell commands, and more
 
 The official docs are [here](/claudechic), but I wanted to share my personal motivation and experience building this.
 

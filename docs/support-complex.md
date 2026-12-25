@@ -77,7 +77,7 @@ More often, teams depend on the good will of support teams of the individual pro
 
 Support teams are made of people, and people everywhere enjoy helping other people (we’re genetically programmed to do this) especially people who have put in the work and are nice.
 
-See [Craft Minimal Bug Reports](https://matthewrocklin.com/minimal-bug-reports.html), which gives tips on how to nicely ask for help in an OSS context.
+See [Craft Minimal Bug Reports](minimal-bug-reports.md), which gives tips on how to nicely ask for help in an OSS context.
 
 Our approach
 ------------
