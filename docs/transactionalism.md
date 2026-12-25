@@ -72,10 +72,7 @@ It's still great to give stuff away though!
 
 For example, at conferences we've been giving out this awesome Dask shirt:
 
-```{figure} /images/dask-punk-shirts.jpeg
-:width: "50%"
-:alt: Dask Punk T-Shirts
-```
+![Dask Punk T-Shirts](images/dask-punk-shirts.jpeg){ width="50%" }
 
 I *love* this shirt.  Good design.  Excellent pun, at least for those who were
 coming of age during Daft Punk.  I want everyone to have one!  So we made

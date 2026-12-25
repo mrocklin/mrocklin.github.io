@@ -1,6 +1,8 @@
 """Post-process RSS feed to add content:encoded with full content."""
 import os
 import re
+from urllib.parse import urljoin
+
 import yaml
 
 
@@ -65,6 +67,15 @@ def on_post_build(config):
 
             # Strip headerlink anchors (pilcrows)
             full_content = re.sub(r'&lt;a class=&#34;headerlink&#34;.*?&lt;/a&gt;', '', full_content)
+
+            # Use full addresses for links and images, since feed readers may not
+            # resolve partial ones like ../images/foo.png
+            full_content = re.sub(
+                r'(&lt;(?:a|img) (?:(?!&gt;).)*?(?:href|src)=&#34;)(?!\w+:)(.*?)(?=&#34;)',
+                lambda m: m.group(1) + urljoin(url, m.group(2)),
+                full_content,
+                flags=re.DOTALL
+            )
 
             # Create content:encoded element
             content_encoded = f'<content:encoded>{full_content}</content:encoded>'

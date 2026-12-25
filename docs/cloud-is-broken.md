@@ -46,24 +46,26 @@ This promise is valuable to companies today.  Developers want this.  Companies n
 Yet most developers we see either don’t use the cloud, or don’t use it well.
 We see two common architectures today:
 
-::::{grid} 1 1 2 2
-:::{grid-item} **Overused Big VM**
+<div class="grid" markdown>
+<div markdown>
+**Overused Big VM**
 
 - They get one Big VM
 - They leave it on all the time
 - Maintenance needs are surprisingly demanding
 - It’s really expensive
 
-:::
-:::{grid-item} **Underused Kubernetes Cluster**
+</div>
+<div markdown>
+**Underused Kubernetes Cluster**
 
 - They deploy Kubernetes
 - Experts use it for 1-2 applications
 - Normal users never really get on board
 - Maintenance costs and non-use eventually kill it
 
-:::
-::::
+</div>
+</div>
 
 What people want is simple.  They want to turn on a bunch of computers, run arbitrary code on those computers, have those computers turn off reliably, and eventually get logs easily.  They want user and cost management without having to set much up.
 
