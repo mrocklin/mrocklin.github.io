@@ -67,7 +67,7 @@ they're all you need for multi-agent-swarm workflows.
 
 In the initial demo of Claude Chic, I show Claude setting up a game of Chess against itself.
 
-<video src="https://github.com/user-attachments/assets/735ebc91-335e-4476-8fde-f49ce1df056a" autoplay loop muted playsinline style="max-width: 100%"></video>
+<video src="https://github.com/user-attachments/assets/735ebc91-335e-4476-8fde-f49ce1df056a" poster="/images/claude-chic/agents.jpg" autoplay loop muted playsinline style="max-width: 100%"></video>
 
 But then I thought
 
@@ -78,7 +78,7 @@ Diplomacy, if you're not familiar, is like "Risk on Steroids without Dice".
 It's a game of pure discussion and guile where seven players try to dominate
 1908 Europe.  Claude knows the game (of course) and so I asked it to set up a game among agents.
 
-<video src="https://github.com/user-attachments/assets/38205b08-fd13-4b84-b153-9f98eab1d759" autoplay loop muted playsinline style="max-width: 100%"></video>
+<video src="https://github.com/user-attachments/assets/38205b08-fd13-4b84-b153-9f98eab1d759" poster="/images/claude-chic/diplomacy.jpg" autoplay loop muted playsinline style="max-width: 100%"></video>
 
 The gameplay was fascinating to watch.  Briefly:
 

@@ -48,6 +48,9 @@ Note: `make serve` uses `--livereload` flag to work around a Python 3.14 + Click
 
 **Images**: Store in `docs/images/`, reference as `![](images/file.png)`
 
+**Videos**: Give each `<video>` a still, like `poster="/images/file.jpg"`. Emails and some feed readers can't play
+videos, and show that instead.
+
 **Internal links**: Use `.md` extension: `[link text](other-article.md)`
 
 **RSS feed**: Generated as `feed_rss_created.xml`, CI copies to `feed.xml` and `atom.xml`

@@ -1,6 +1,7 @@
 """Post-process RSS feed to add content:encoded with full content."""
 import os
 import re
+from html import escape, unescape
 from urllib.parse import urljoin
 
 import yaml
@@ -68,10 +69,22 @@ def on_post_build(config):
             # Strip headerlink anchors (pilcrows)
             full_content = re.sub(r'&lt;a class=&#34;headerlink&#34;.*?&lt;/a&gt;', '', full_content)
 
+            # Use the title that's on the page, not the short name from the menu
+            heading = re.search(r'&lt;h1.*?&gt;(.*?)&lt;/h1&gt;', full_content, re.DOTALL)
+            if heading:
+                title = unescape(re.sub(r'<.*?>', '', unescape(heading.group(1)))).strip()
+                item = re.sub(
+                    r'<title>.*?</title>',
+                    lambda m: f'<title>{escape(title, quote=False)}</title>',
+                    item,
+                    count=1,
+                    flags=re.DOTALL
+                )
+
             # Use full addresses for links and images, since feed readers may not
             # resolve partial ones like ../images/foo.png
             full_content = re.sub(
-                r'(&lt;(?:a|img) (?:(?!&gt;).)*?(?:href|src)=&#34;)(?!\w+:)(.*?)(?=&#34;)',
+                r'(&lt;(?:a|img|video) (?:(?!&gt;).)*?(?:href|src|poster)=&#34;)(?!\w+:)(.*?)(?=&#34;)',
                 lambda m: m.group(1) + urljoin(url, m.group(2)),
                 full_content,
                 flags=re.DOTALL

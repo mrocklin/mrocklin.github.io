@@ -27,7 +27,7 @@ Recently I was chatting with an investor about the market and they asked:
 My answer, after thinking about it for a while, was this:
 
 > *Boring shit.*<br/>
-> *The people I talk to struggle most with the **basics of cloud computing.***
+> *The people I talk to struggle most with the* ***basics of cloud computing.***
 
 This article explores this answer in more depth, drawing on undelivered promises, and the launch of the iPod.
 

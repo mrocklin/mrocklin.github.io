@@ -24,7 +24,7 @@ Or, if you prefer to jump right in, Claude Chic can explain itself:
 uvx claudechic /welcome
 ```
 
-<video src="https://github.com/user-attachments/assets/bbdae8ac-9ddb-455b-8282-b52cfb73c4e8" autoplay loop muted playsinline style="max-width: 100%"></video>
+<video src="https://github.com/user-attachments/assets/bbdae8ac-9ddb-455b-8282-b52cfb73c4e8" poster="/images/claude-chic/welcome.jpg" autoplay loop muted playsinline style="max-width: 100%"></video>
 
 
 ## 0. Motivation
@@ -142,7 +142,7 @@ Now that all of my TODO items can run at once, worktrees shift the decision from
 
 Multiple agents run concurrently in one session and can talk to each other.  Here they play chess:
 
-<video src="https://github.com/user-attachments/assets/735ebc91-335e-4476-8fde-f49ce1df056a" autoplay loop muted playsinline style="max-width: 100%"></video>
+<video src="https://github.com/user-attachments/assets/735ebc91-335e-4476-8fde-f49ce1df056a" poster="/images/claude-chic/agents.jpg" autoplay loop muted playsinline style="max-width: 100%"></video>
 
 This is a cute demo, but in practice I use multiple agents with prompts like the following:
 
@@ -160,7 +160,7 @@ Claude Chic comes with myriad other niceties like a `/diff` viewer, vim keybindi
 
 Review uncommitted changes before asking Claude to commit:
 
-<video src="https://github.com/user-attachments/assets/3c0c262b-2a23-4486-92c4-b97705a0819d" autoplay loop muted playsinline style="max-width: 100%"></video>
+<video src="https://github.com/user-attachments/assets/3c0c262b-2a23-4486-92c4-b97705a0819d" poster="/images/claude-chic/diff.jpg" autoplay loop muted playsinline style="max-width: 100%"></video>
 
 I used to switch back and forth to a terminal to run `git diff`.  Now I get something that I like more than `git diff` and without context switching.
 
@@ -168,7 +168,7 @@ I used to switch back and forth to a terminal to run `git diff`.  Now I get some
 
 Run shell commands without leaving the UI:
 
-<video src="https://github.com/user-attachments/assets/85f3dbe0-9a88-436e-aa9d-c1ba012c1f0e" autoplay loop muted playsinline style="max-width: 100%"></video>
+<video src="https://github.com/user-attachments/assets/85f3dbe0-9a88-436e-aa9d-c1ba012c1f0e" poster="/images/claude-chic/shell.jpg" autoplay loop muted playsinline style="max-width: 100%"></video>
 
 I typically use this for `git log` and `vim`, but it's nice generally.
 
