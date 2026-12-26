@@ -13,8 +13,8 @@
     <language>en</language>
 
     
-    <pubDate>Fri, 25 Dec 2026 23:46:14 -0000</pubDate>
-    <lastBuildDate>Fri, 25 Dec 2026 23:46:14 -0000</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 01:03:59 -0000</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:03:59 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -32,7 +32,7 @@
     
     
     <item>
-      <title>What I&#39;ve been up to in 2026</title>
+      <title>What I've been up to in 2026</title>
       
       
         
@@ -79,12 +79,12 @@ One of these users was a one-man quant finance shop who wanted someone to improv
 &lt;p&gt;-matt&lt;/p&gt;
 &lt;/blockquote&gt;</description>
       <link>https://matthewrocklin.com/2026-year-end/</link>
-      <pubDate>Fri, 25 Dec 2026 23:44:55 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:00:08 +0000</pubDate>
       <source url="https://matthewrocklin.com/feed_rss_updated.xml">Matthew Rocklin</source>
       
       <guid isPermaLink="true">https://matthewrocklin.com/2026-year-end/</guid>
       
-      <enclosure url="https://matthewrocklin.com/assets/images/social/2026-year-end.png" type="image/png" length="293859" />
+      <enclosure url="https://matthewrocklin.com/assets/images/social/2026-year-end.png" type="image/png" length="295352" />
       
     <content:encoded>&lt;h1 id=&#34;what-ive-been-up-to-in-2026&#34;&gt;What I&#39;ve been up to in 2026&lt;/h1&gt;
 &lt;p&gt;Earlier this year I &lt;a href=&#34;https://matthewrocklin.com/stepping-back/&#34;&gt;stepped back&lt;/a&gt; from commitments in previous open source and commercial endeavors (mostly Dask and Coiled).  This was good: &lt;strong&gt;stepping back made space to do new things&lt;/strong&gt;.&lt;/p&gt;
@@ -136,12 +136,12 @@ One of these users was a one-man quant finance shop who wanted someone to improv
       
       <description>Six months into AI-assisted work, the biggest gains come from broad context, cross-domain reasoning, and feedback systems that help agents converge.</description>
       <link>https://matthewrocklin.com/ai-2026-06/</link>
-      <pubDate>Fri, 25 Dec 2026 23:44:55 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:00:08 +0000</pubDate>
       <source url="https://matthewrocklin.com/feed_rss_updated.xml">Matthew Rocklin</source>
       
       <guid isPermaLink="true">https://matthewrocklin.com/ai-2026-06/</guid>
       
-      <enclosure url="https://matthewrocklin.com/assets/images/social/ai-2026-06.png" type="image/png" length="312451" />
+      <enclosure url="https://matthewrocklin.com/assets/images/social/ai-2026-06.png" type="image/png" length="312296" />
       
     <content:encoded>&lt;h1 id=&#34;updated-thoughts-on-ai&#34;&gt;Updated Thoughts on AI&lt;/h1&gt;
 &lt;p&gt;Six months ago many of us wrote articles about AI.  I certainly did: &lt;a href=&#34;https://matthewrocklin.com/ai-zealotry/&#34;&gt;AI Zealotry&lt;/a&gt;, &lt;a href=&#34;https://matthewrocklin.com/ai-beginners/&#34;&gt;We&#39;re All Beginners Again&lt;/a&gt;, &lt;a href=&#34;https://matthewrocklin.com/ai-multi-agent/&#34;&gt;Multi-Agent Workflows&lt;/a&gt;, and &lt;a href=&#34;https://matthewrocklin.com/introducing-claude-chic/&#34;&gt;Introducing Claude Chic&lt;/a&gt;.&lt;/p&gt;
@@ -359,7 +359,7 @@ Each worker&amp;#39;s top-3 most unusual span types vs the median worker; Excess
 &lt;p&gt;My stance today is that agents should have broad context and strong feedback systems and that humans need to improve on stepping back and thinking.&lt;/p&gt;</content:encoded></item>
     
     <item>
-      <title>Beginning Again</title>
+      <title>We're all Beginners Again</title>
       
       
         
@@ -370,12 +370,12 @@ Each worker&amp;#39;s top-3 most unusual span types vs the median worker; Excess
       
       <description>Everyone feels behind on AI, but no one is ahead. That shared beginner status is what makes this moment so fun.</description>
       <link>https://matthewrocklin.com/ai-beginners/</link>
-      <pubDate>Fri, 25 Dec 2026 23:44:55 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:00:08 +0000</pubDate>
       <source url="https://matthewrocklin.com/feed_rss_updated.xml">Matthew Rocklin</source>
       
       <guid isPermaLink="true">https://matthewrocklin.com/ai-beginners/</guid>
       
-      <enclosure url="https://matthewrocklin.com/assets/images/social/ai-beginners.png" type="image/png" length="305119" />
+      <enclosure url="https://matthewrocklin.com/assets/images/social/ai-beginners.png" type="image/png" length="309334" />
       
     <content:encoded>&lt;h1 id=&#34;were-all-beginners-again&#34;&gt;We&#39;re all Beginners Again&lt;/h1&gt;
 &lt;p&gt;While interviewing early adopters of &lt;a href=&#34;https://matthewrocklin.com/introducing-claude-chic&#34;&gt;Claude Chic&lt;/a&gt; I heard two common refrains:&lt;/p&gt;
@@ -418,7 +418,7 @@ Each worker&amp;#39;s top-3 most unusual span types vs the median worker; Excess
 &lt;p&gt;With COVID and remote work we&#39;ve gotten too efficient with our communication.  We need more un-conferences and hallway tracks—the unstructured spaces where real ideas emerge.&lt;/p&gt;</content:encoded></item>
     
     <item>
-      <title>Multi-Agent Workflows</title>
+      <title>Multi Agent Swarms: Initial Thoughts</title>
       
       
         
@@ -429,12 +429,12 @@ Each worker&amp;#39;s top-3 most unusual span types vs the median worker; Excess
       
       <description>Exploring multi-agent AI workflows—what works, what doesn't, and lessons from playing Diplomacy with Claude agents.</description>
       <link>https://matthewrocklin.com/ai-multi-agent/</link>
-      <pubDate>Fri, 25 Dec 2026 23:44:55 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:00:08 +0000</pubDate>
       <source url="https://matthewrocklin.com/feed_rss_updated.xml">Matthew Rocklin</source>
       
       <guid isPermaLink="true">https://matthewrocklin.com/ai-multi-agent/</guid>
       
-      <enclosure url="https://matthewrocklin.com/assets/images/social/ai-multi-agent.png" type="image/png" length="307354" />
+      <enclosure url="https://matthewrocklin.com/assets/images/social/ai-multi-agent.png" type="image/png" length="312778" />
       
     <content:encoded>&lt;h1 id=&#34;multi-agent-swarms-initial-thoughts&#34;&gt;Multi Agent Swarms: Initial Thoughts&lt;/h1&gt;
 &lt;p&gt;Like many of us, I read articles about systems like &lt;a href=&#34;https://steve-yegge.medium.com/welcome-to-gas-town-4f25ee16dd04&#34;&gt;Gas
@@ -489,7 +489,7 @@ agents can follow&lt;/li&gt;
 they&#39;re all you need for multi-agent-swarm workflows.&lt;/p&gt;
 &lt;h2 id=&#34;first-experiment-diplomacy&#34;&gt;First Experiment: Diplomacy&lt;/h2&gt;
 &lt;p&gt;In the initial demo of Claude Chic, I show Claude setting up a game of Chess against itself.&lt;/p&gt;
-&lt;video src=&#34;https://github.com/user-attachments/assets/735ebc91-335e-4476-8fde-f49ce1df056a&#34; autoplay loop muted playsinline style=&#34;max-width: 100%&#34;&gt;&lt;/video&gt;
+&lt;video src=&#34;https://github.com/user-attachments/assets/735ebc91-335e-4476-8fde-f49ce1df056a&#34; poster=&#34;https://matthewrocklin.com/images/claude-chic/agents.jpg&#34; autoplay loop muted playsinline style=&#34;max-width: 100%&#34;&gt;&lt;/video&gt;
 
 &lt;p&gt;But then I thought&lt;/p&gt;
 &lt;ul&gt;
@@ -499,7 +499,7 @@ they&#39;re all you need for multi-agent-swarm workflows.&lt;/p&gt;
 &lt;p&gt;Diplomacy, if you&#39;re not familiar, is like &#34;Risk on Steroids without Dice&#34;.
 It&#39;s a game of pure discussion and guile where seven players try to dominate
 1908 Europe.  Claude knows the game (of course) and so I asked it to set up a game among agents.&lt;/p&gt;
-&lt;video src=&#34;https://github.com/user-attachments/assets/38205b08-fd13-4b84-b153-9f98eab1d759&#34; autoplay loop muted playsinline style=&#34;max-width: 100%&#34;&gt;&lt;/video&gt;
+&lt;video src=&#34;https://github.com/user-attachments/assets/38205b08-fd13-4b84-b153-9f98eab1d759&#34; poster=&#34;https://matthewrocklin.com/images/claude-chic/diplomacy.jpg&#34; autoplay loop muted playsinline style=&#34;max-width: 100%&#34;&gt;&lt;/video&gt;
 
 &lt;p&gt;The gameplay was fascinating to watch.  Briefly:&lt;/p&gt;
 &lt;ul&gt;
@@ -643,12 +643,12 @@ whatever else, quite interesting.&lt;/p&gt;</content:encoded></item>
       
       <description>Senior engineers are best positioned to benefit from AI. We're good enough to avoid slop, and there's so much we can accomplish. I wouldn't go back.</description>
       <link>https://matthewrocklin.com/ai-zealotry/</link>
-      <pubDate>Fri, 25 Dec 2026 23:44:55 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:00:08 +0000</pubDate>
       <source url="https://matthewrocklin.com/feed_rss_updated.xml">Matthew Rocklin</source>
       
       <guid isPermaLink="true">https://matthewrocklin.com/ai-zealotry/</guid>
       
-      <enclosure url="https://matthewrocklin.com/assets/images/social/ai-zealotry.png" type="image/png" length="301689" />
+      <enclosure url="https://matthewrocklin.com/assets/images/social/ai-zealotry.png" type="image/png" length="305196" />
       
     <content:encoded>&lt;h1 id=&#34;ai-zealotry&#34;&gt;AI Zealotry&lt;/h1&gt;
 &lt;p&gt;I develop with AI today.  It&#39;s great.&lt;/p&gt;
@@ -1016,12 +1016,12 @@ Code is free now.&lt;/p&gt;</content:encoded></item>
       
       <description>How we present ourselves has unreasonable effectiveness on perception. An excellent Zoom setup costs $2000 and a day—anyone can achieve the unfair advantage that tall people have naturally.</description>
       <link>https://matthewrocklin.com/audio-visual/</link>
-      <pubDate>Fri, 25 Dec 2026 23:44:55 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:00:08 +0000</pubDate>
       <source url="https://matthewrocklin.com/feed_rss_updated.xml">Matthew Rocklin</source>
       
       <guid isPermaLink="true">https://matthewrocklin.com/audio-visual/</guid>
       
-      <enclosure url="https://matthewrocklin.com/assets/images/social/audio-visual.png" type="image/png" length="303565" />
+      <enclosure url="https://matthewrocklin.com/assets/images/social/audio-visual.png" type="image/png" length="310402" />
       
     <content:encoded>&lt;h1 id=&#34;audio-visual-setup&#34;&gt;Audio-Visual Setup&lt;/h1&gt;
 &lt;p&gt;&lt;em&gt;HD is the new tall&lt;/em&gt;&lt;/p&gt;
@@ -1092,12 +1092,12 @@ cost about $1000.&lt;/p&gt;
       
       <description>Abstraction has costs. Every layer you add is another place readers have to look. Sometimes the clearest code is the most direct.</description>
       <link>https://matthewrocklin.com/avoid-indirection/</link>
-      <pubDate>Fri, 25 Dec 2026 23:44:55 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:00:08 +0000</pubDate>
       <source url="https://matthewrocklin.com/feed_rss_updated.xml">Matthew Rocklin</source>
       
       <guid isPermaLink="true">https://matthewrocklin.com/avoid-indirection/</guid>
       
-      <enclosure url="https://matthewrocklin.com/assets/images/social/avoid-indirection.png" type="image/png" length="300077" />
+      <enclosure url="https://matthewrocklin.com/assets/images/social/avoid-indirection.png" type="image/png" length="304269" />
       
     <content:encoded>&lt;h1 id=&#34;avoid-indirection&#34;&gt;Avoid Indirection&lt;/h1&gt;
 &lt;p&gt;This post argues for avoiding indirection in community code.&lt;/p&gt;
@@ -1189,12 +1189,12 @@ that is felt more acutely by everyone reading the code except the original autho
       
       <description>Fair benchmarks are surprisingly difficult even with best intentions. We judge others by our objectives, fail to use their projects with expertise, and gravitate toward cases where we excel.</description>
       <link>https://matthewrocklin.com/biased-benchmarks/</link>
-      <pubDate>Fri, 25 Dec 2026 23:44:55 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:00:08 +0000</pubDate>
       <source url="https://matthewrocklin.com/feed_rss_updated.xml">Matthew Rocklin</source>
       
       <guid isPermaLink="true">https://matthewrocklin.com/biased-benchmarks/</guid>
       
-      <enclosure url="https://matthewrocklin.com/assets/images/social/biased-benchmarks.png" type="image/png" length="303948" />
+      <enclosure url="https://matthewrocklin.com/assets/images/social/biased-benchmarks.png" type="image/png" length="313784" />
       
     <content:encoded>&lt;h1 id=&#34;biased-benchmarks&#34;&gt;Biased Benchmarks&lt;/h1&gt;
 &lt;p&gt;&lt;em&gt;honesty is hard&lt;/em&gt;&lt;/p&gt;
@@ -1343,7 +1343,7 @@ Potential clients generally have the sense that we&#39;re trustworthy.&lt;/p&gt;
 proficiency.&lt;/p&gt;</content:encoded></item>
     
     <item>
-      <title>Short attention span</title>
+      <title>Short Attention Span</title>
       
       
         
@@ -1354,12 +1354,12 @@ proficiency.&lt;/p&gt;</content:encoded></item>
       
       <description>Speaking truth is easy. Getting people to listen is hard. Practical advice on respecting your reader through an attention span budget.</description>
       <link>https://matthewrocklin.com/brevity/</link>
-      <pubDate>Fri, 25 Dec 2026 23:44:55 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:00:08 +0000</pubDate>
       <source url="https://matthewrocklin.com/feed_rss_updated.xml">Matthew Rocklin</source>
       
       <guid isPermaLink="true">https://matthewrocklin.com/brevity/</guid>
       
-      <enclosure url="https://matthewrocklin.com/assets/images/social/brevity.png" type="image/png" length="303904" />
+      <enclosure url="https://matthewrocklin.com/assets/images/social/brevity.png" type="image/png" length="310564" />
       
     <content:encoded>&lt;h1 id=&#34;short-attention-span&#34;&gt;Short Attention Span&lt;/h1&gt;
 &lt;p&gt;Speaking truth is easy.  Getting people to listen is hard.&lt;/p&gt;
@@ -1554,7 +1554,7 @@ simultaneously shoving knowledge into their brain.&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Thank you to &lt;a href=&#34;https://hugobowne.github.io/&#34;&gt;Hugo Bowne-Anderson&lt;/a&gt; for his thoughtful remarks on this post&lt;/em&gt;&lt;/p&gt;</content:encoded></item>
     
     <item>
-      <title>I Walked across Spain</title>
+      <title>I Walked Across Spain</title>
       
       
         
@@ -1565,12 +1565,12 @@ simultaneously shoving knowledge into their brain.&lt;/strong&gt;&lt;/p&gt;
       
       <description>Reflections from 27 days and 500 miles across Spain. The overlapping physical, social, cultural, and spiritual layers that make this pilgrimage meaningfully different.</description>
       <link>https://matthewrocklin.com/camino/</link>
-      <pubDate>Fri, 25 Dec 2026 23:44:55 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:00:08 +0000</pubDate>
       <source url="https://matthewrocklin.com/feed_rss_updated.xml">Matthew Rocklin</source>
       
       <guid isPermaLink="true">https://matthewrocklin.com/camino/</guid>
       
-      <enclosure url="https://matthewrocklin.com/assets/images/social/camino.png" type="image/png" length="312359" />
+      <enclosure url="https://matthewrocklin.com/assets/images/social/camino.png" type="image/png" length="318528" />
       
     <content:encoded>&lt;h1 id=&#34;i-walked-across-spain&#34;&gt;I Walked Across Spain&lt;/h1&gt;
 &lt;p&gt;Last month I walked across Spain, east to west, following the historic &lt;a href=&#34;https://en.wikipedia.org/wiki/Camino_de_Santiago&#34;&gt;Camino de Santiago&lt;/a&gt;,
@@ -1765,12 +1765,12 @@ This might be an especially important time to step outside our lives and reflect
       
       <description>A week of plan mode, custom themes, performance optimizations, and the --yolo flag</description>
       <link>https://matthewrocklin.com/claude-chic-week-2/</link>
-      <pubDate>Fri, 25 Dec 2026 23:44:55 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:00:08 +0000</pubDate>
       <source url="https://matthewrocklin.com/feed_rss_updated.xml">Matthew Rocklin</source>
       
       <guid isPermaLink="true">https://matthewrocklin.com/claude-chic-week-2/</guid>
       
-      <enclosure url="https://matthewrocklin.com/assets/images/social/claude-chic-week-2.png" type="image/png" length="302766" />
+      <enclosure url="https://matthewrocklin.com/assets/images/social/claude-chic-week-2.png" type="image/png" length="311572" />
       
     <content:encoded>&lt;h1 id=&#34;claude-chic-week-2&#34;&gt;Claude Chic: Week 2&lt;/h1&gt;
 &lt;p&gt;&lt;em&gt;Unlike most of my writing, this post was largely written by Claude&lt;/em&gt;:&lt;/p&gt;
@@ -1903,12 +1903,12 @@ This might be an especially important time to step outside our lives and reflect
       
       <description>What hunger am I seeing on the ground? Boring shit. People struggle most with the basics of cloud computing. The promise remains undelivered.</description>
       <link>https://matthewrocklin.com/cloud-is-broken/</link>
-      <pubDate>Fri, 25 Dec 2026 23:44:55 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:00:08 +0000</pubDate>
       <source url="https://matthewrocklin.com/feed_rss_updated.xml">Matthew Rocklin</source>
       
       <guid isPermaLink="true">https://matthewrocklin.com/cloud-is-broken/</guid>
       
-      <enclosure url="https://matthewrocklin.com/assets/images/social/cloud-is-broken.png" type="image/png" length="310432" />
+      <enclosure url="https://matthewrocklin.com/assets/images/social/cloud-is-broken.png" type="image/png" length="316269" />
       
     <content:encoded>&lt;h1 id=&#34;cloud-computing-is-broken&#34;&gt;Cloud Computing is Broken&lt;/h1&gt;
 &lt;div class=&#34;admonition quote&#34;&gt;
@@ -1927,7 +1927,7 @@ This might be an especially important time to step outside our lives and reflect
 &lt;p&gt;My answer, after thinking about it for a while, was this:&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;&lt;em&gt;Boring shit.&lt;/em&gt;&lt;br/&gt;
-&lt;em&gt;The people I talk to struggle most with the &lt;/em&gt;&lt;em&gt;basics of cloud computing.&lt;/em&gt;**&lt;/p&gt;
+&lt;em&gt;The people I talk to struggle most with the&lt;/em&gt; &lt;strong&gt;&lt;em&gt;basics of cloud computing.&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;p&gt;This article explores this answer in more depth, drawing on undelivered promises, and the launch of the iPod.&lt;/p&gt;
 &lt;h2 id=&#34;promise-of-cloud-computing-undelivered&#34;&gt;Promise of Cloud Computing, Undelivered&lt;/h2&gt;
@@ -2036,12 +2036,12 @@ Cloud and compute platforms are certainly among them.&lt;/p&gt;</content:encoded
       
       <description>When you hit a roadblock, don't ask "what should we do?" Own the problem. Propose a solution. Help your team by carrying the weight yourself.</description>
       <link>https://matthewrocklin.com/decision-fatigue/</link>
-      <pubDate>Fri, 25 Dec 2026 23:44:55 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:00:08 +0000</pubDate>
       <source url="https://matthewrocklin.com/feed_rss_updated.xml">Matthew Rocklin</source>
       
       <guid isPermaLink="true">https://matthewrocklin.com/decision-fatigue/</guid>
       
-      <enclosure url="https://matthewrocklin.com/assets/images/social/decision-fatigue.png" type="image/png" length="305883" />
+      <enclosure url="https://matthewrocklin.com/assets/images/social/decision-fatigue.png" type="image/png" length="310794" />
       
     <content:encoded>&lt;h1 id=&#34;decision-fatigue&#34;&gt;Decision Fatigue&lt;/h1&gt;
 &lt;p&gt;Making decisions is hard work, even if the decisions are low stakes.
@@ -2112,12 +2112,12 @@ different phrases:&lt;/p&gt;
       
       <description>Resist the urge to answer technical questions. We want to show off how things work, but we often dive too deep before understanding the customer's actual problem.</description>
       <link>https://matthewrocklin.com/engineers-and-sales/</link>
-      <pubDate>Fri, 25 Dec 2026 23:44:55 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:00:08 +0000</pubDate>
       <source url="https://matthewrocklin.com/feed_rss_updated.xml">Matthew Rocklin</source>
       
       <guid isPermaLink="true">https://matthewrocklin.com/engineers-and-sales/</guid>
       
-      <enclosure url="https://matthewrocklin.com/assets/images/social/engineers-and-sales.png" type="image/png" length="300195" />
+      <enclosure url="https://matthewrocklin.com/assets/images/social/engineers-and-sales.png" type="image/png" length="303215" />
       
     <content:encoded>&lt;h1 id=&#34;listen-to-sell&#34;&gt;Listen to Sell&lt;/h1&gt;
 &lt;ul&gt;
@@ -2206,12 +2206,12 @@ product.&lt;/p&gt;</content:encoded></item>
       
       <description>LinkedIn shows only the final act. We connect to heroes during their struggles, not their victories. The solution: fail heroically in public.</description>
       <link>https://matthewrocklin.com/fail-in-public/</link>
-      <pubDate>Fri, 25 Dec 2026 23:44:55 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:00:08 +0000</pubDate>
       <source url="https://matthewrocklin.com/feed_rss_updated.xml">Matthew Rocklin</source>
       
       <guid isPermaLink="true">https://matthewrocklin.com/fail-in-public/</guid>
       
-      <enclosure url="https://matthewrocklin.com/assets/images/social/fail-in-public.png" type="image/png" length="308571" />
+      <enclosure url="https://matthewrocklin.com/assets/images/social/fail-in-public.png" type="image/png" length="314606" />
       
     <content:encoded>&lt;h1 id=&#34;twitter-linkedin-and-failing-in-public&#34;&gt;Twitter, LinkedIn, and Failing in Public&lt;/h1&gt;
 &lt;p&gt;Twitter is dead. Long live LinkedIn. Well, kinda.&lt;/p&gt;
@@ -2233,12 +2233,12 @@ product.&lt;/p&gt;</content:encoded></item>
       
       <description>Someone has to pay the psychological cost of uncertainty. I choose honesty, even when it has negative consequences.</description>
       <link>https://matthewrocklin.com/failure/</link>
-      <pubDate>Fri, 25 Dec 2026 23:44:55 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:00:08 +0000</pubDate>
       <source url="https://matthewrocklin.com/feed_rss_updated.xml">Matthew Rocklin</source>
       
       <guid isPermaLink="true">https://matthewrocklin.com/failure/</guid>
       
-      <enclosure url="https://matthewrocklin.com/assets/images/social/failure.png" type="image/png" length="299410" />
+      <enclosure url="https://matthewrocklin.com/assets/images/social/failure.png" type="image/png" length="303077" />
       
     <content:encoded>&lt;h1 id=&#34;failure&#34;&gt;Failure&lt;/h1&gt;
 &lt;p&gt;Most startups fail, and yet most CEOs project inevitable success.  What gives?&lt;/p&gt;
@@ -2285,12 +2285,12 @@ which I appreciate.&lt;/p&gt;</content:encoded></item>
       
       <description>A fast review cycle is incredibly valuable. Distinguish obligatory comments that stop regressions from commendable ones that add enhancements. Better is the enemy of good.</description>
       <link>https://matthewrocklin.com/fast-review/</link>
-      <pubDate>Fri, 25 Dec 2026 23:44:55 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:00:08 +0000</pubDate>
       <source url="https://matthewrocklin.com/feed_rss_updated.xml">Matthew Rocklin</source>
       
       <guid isPermaLink="true">https://matthewrocklin.com/fast-review/</guid>
       
-      <enclosure url="https://matthewrocklin.com/assets/images/social/fast-review.png" type="image/png" length="308328" />
+      <enclosure url="https://matthewrocklin.com/assets/images/social/fast-review.png" type="image/png" length="314100" />
       
     <content:encoded>&lt;h1 id=&#34;small-scope-reviews&#34;&gt;Small Scope Reviews&lt;/h1&gt;
 &lt;p&gt;This is a &lt;a href=&#34;https://matthewrocklin.com/blog/work/2019/06/25/write-short-blogposts&#34;&gt;fast blogpost&lt;/a&gt; please excuse the brevity.&lt;/p&gt;
@@ -2415,12 +2415,12 @@ of scope creep, and often in directions that are not primary foci of the team.&l
       
       <description>Open source code review taught me to give intense, detailed feedback. Then I became a manager and learned why that doesn't always translate.</description>
       <link>https://matthewrocklin.com/feedback/</link>
-      <pubDate>Fri, 25 Dec 2026 23:44:55 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:00:08 +0000</pubDate>
       <source url="https://matthewrocklin.com/feed_rss_updated.xml">Matthew Rocklin</source>
       
       <guid isPermaLink="true">https://matthewrocklin.com/feedback/</guid>
       
-      <enclosure url="https://matthewrocklin.com/assets/images/social/feedback.png" type="image/png" length="313584" />
+      <enclosure url="https://matthewrocklin.com/assets/images/social/feedback.png" type="image/png" length="323536" />
       
     <content:encoded>&lt;h1 id=&#34;how-github-taught-me-to-micromanage&#34;&gt;How GitHub taught me to Micromanage&lt;/h1&gt;
 &lt;p&gt;Feedback is critical to performing good work as a team.
@@ -2630,12 +2630,12 @@ blogposts).&lt;/p&gt;
       
       <description>Let's run Xarray workloads on this new thing I built, Frisky, a Dask scheduler in Rust.</description>
       <link>https://matthewrocklin.com/frisky-xarray/</link>
-      <pubDate>Fri, 25 Dec 2026 23:44:55 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:00:08 +0000</pubDate>
       <source url="https://matthewrocklin.com/feed_rss_updated.xml">Matthew Rocklin</source>
       
       <guid isPermaLink="true">https://matthewrocklin.com/frisky-xarray/</guid>
       
-      <enclosure url="https://matthewrocklin.com/assets/images/social/frisky-xarray.png" type="image/png" length="307992" />
+      <enclosure url="https://matthewrocklin.com/assets/images/social/frisky-xarray.png" type="image/png" length="313951" />
       
     <content:encoded>&lt;h1 id=&#34;frisky-and-xarray-example&#34;&gt;Frisky and Xarray Example&lt;/h1&gt;
 &lt;p&gt;A couple months ago I was doing some consulting work for a finance group that used Dask and Xarray at the ~10 TiB scale.  It was slow.  I decided to make it faster.&lt;/p&gt;
@@ -2695,12 +2695,12 @@ And report the inevitable issues at
       
       <description>A nailgun puts nails into wood. A hammer whacks things. Simple tools with humble opinions are more versatile than specialized ones.</description>
       <link>https://matthewrocklin.com/hammers-and-nailguns/</link>
-      <pubDate>Fri, 25 Dec 2026 23:44:55 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:00:08 +0000</pubDate>
       <source url="https://matthewrocklin.com/feed_rss_updated.xml">Matthew Rocklin</source>
       
       <guid isPermaLink="true">https://matthewrocklin.com/hammers-and-nailguns/</guid>
       
-      <enclosure url="https://matthewrocklin.com/assets/images/social/hammers-and-nailguns.png" type="image/png" length="305400" />
+      <enclosure url="https://matthewrocklin.com/assets/images/social/hammers-and-nailguns.png" type="image/png" length="309847" />
       
     <content:encoded>&lt;h1 id=&#34;hammers-and-nailguns&#34;&gt;Hammers and Nailguns&lt;/h1&gt;
 &lt;p&gt;People often ask me, &lt;em&gt;&#34;What is your tool for?&#34;&lt;/em&gt;&lt;/p&gt;
