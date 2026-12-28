@@ -24,6 +24,8 @@
 })();
 </script>
 
+{% include "partials/subscribe.html" %}
+
 <h2>Comments</h2>
 <script>
 (function() {
@@ -63,5 +65,7 @@
   observer.observe(document.body, { attributes: true, attributeFilter: ['data-md-color-scheme'] });
 })();
 </script>
+{% elif page and page.is_homepage %}
+{% include "partials/subscribe.html" %}
 {% endif %}
 {% endblock %}

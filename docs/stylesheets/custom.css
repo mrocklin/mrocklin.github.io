@@ -423,6 +423,63 @@ a.article-item:hover .article-title {
   padding: 0;
 }
 
+/* Subscribe by email: a line of text with a blank to fill in */
+.subscribe {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 1rem;
+  margin: 1.5rem 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.subscribe label {
+  font-weight: 500;
+}
+
+.subscribe-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  max-width: 100%;
+}
+
+.subscribe input,
+.subscribe button {
+  padding: 0.2rem 0;
+}
+
+.subscribe input {
+  width: 13rem;
+  min-width: 0;
+  border-bottom: 1px solid var(--md-default-fg-color--lighter);
+  background: none;
+  color: var(--md-default-fg-color);
+  font-size: 16px; /* iPhones zoom in on anything smaller */
+}
+
+.subscribe input::placeholder {
+  color: var(--md-default-fg-color--light);
+}
+
+.subscribe input:focus {
+  border-color: var(--md-accent-fg-color);
+  box-shadow: 0 1px var(--md-accent-fg-color);
+}
+
+.subscribe button {
+  color: var(--md-accent-fg-color);
+  font-weight: 500;
+  outline-offset: 3px;
+  cursor: pointer;
+}
+
+.subscribe button:hover {
+  color: var(--md-accent-fg-color--hover);
+}
+
 /* Buttons - accent colored */
 .md-button {
   color: var(--md-accent-fg-color) !important;

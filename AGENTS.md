@@ -28,6 +28,10 @@ Note: `make serve` uses `--livereload` flag to work around a Python 3.14 + Click
 
 **Hook system**: `hooks/recent_articles.py` parses front matter from all articles and exposes `recent_articles` and `all_articles` to Jinja templates for sidebar display.
 
+**Email subscriptions**: [Justpost](https://post.just.rocks) reads our RSS feed and emails new posts to subscribers. The form is
+`overrides/partials/subscribe.html`. It's on the home page, the articles page, and after each article.
+The envelope in the sidebar (`overrides/partials/nav.html`) links to the same address.
+
 ## Adding Articles
 
 1. Create `docs/article-name.md` with front matter:
