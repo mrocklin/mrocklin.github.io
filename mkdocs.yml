@@ -58,13 +58,6 @@ extra:
   analytics:
     provider: google
     property: G-ZCP1VCVST7
-  social:
-    - icon: fontawesome/brands/github
-      link: https://github.com/mrocklin
-    - icon: fontawesome/brands/mastodon
-      link: https://fosstodon.org/@mrocklin
-    - icon: material/rss
-      link: /feed.xml
 
 markdown_extensions:
   - toc:

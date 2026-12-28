@@ -289,8 +289,7 @@
 
 /* Don't underline nav links */
 .md-nav a,
-.md-header a,
-.md-footer a {
+.md-header a {
   border-bottom: none;
 }
 

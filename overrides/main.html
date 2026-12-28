@@ -8,6 +8,9 @@
 </label>
 {% endblock %}
 
+{# No footer #}
+{% block footer %}{% endblock %}
+
 {% block content %}
 {{ super() }}
 {% if page and page.meta and page.meta.date %}
