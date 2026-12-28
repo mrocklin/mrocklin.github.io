@@ -360,9 +360,9 @@
 
 /* Recent articles section - uses nav markup, just adds separator */
 .recent-articles-section {
-  margin-top: 1rem;
-  padding-top: 1rem;
-  border-top: 1px solid var(--md-default-fg-color--lightest);
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
 }
 
 .more-articles-link {
